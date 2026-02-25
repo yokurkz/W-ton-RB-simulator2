@@ -1,0 +1,12 @@
+[project]
+name = "simulator2"
+version = "0.1.0"
+description = "Dual-Ttar Parameter Model Simulator"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "streamlit",
+    "plotly",
+]
